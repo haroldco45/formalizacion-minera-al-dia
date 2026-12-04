@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-03T13:48:48.190Z",
+ "actualizado": "2026-12-04T08:34:46.884Z",
  "items": [
+  {
+   "publicado": "2026-12-02T08:34:37.295Z",
+   "id": "zykXTSq4kE4",
+   "titulo": "Conversatorio sobre el Proyecto de Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE)",
+   "canal": "Hágase Instituto",
+   "hace": "hace 2 días",
+   "duracion": "1:41",
+   "visto": "2026-12-04T08:34:38.527Z"
+  },
+  {
+   "publicado": "2026-12-01T08:34:37.295Z",
+   "id": "x2vb2PpX6PA",
+   "titulo": "Pequeña minería legal en Colombia",
+   "canal": "Andrés Martínez",
+   "hace": "hace 3 días",
+   "duracion": "1:35",
+   "visto": "2026-12-04T08:34:46.884Z"
+  },
   {
    "publicado": "2026-11-28T12:08:50.723Z",
    "id": "OAByjC1IL6U",
@@ -252,24 +270,6 @@
    "hace": "hace 4 m",
    "duracion": "3:02",
    "visto": "2026-11-29T09:22:14.645Z"
-  },
-  {
-   "publicado": "2026-07-28T12:11:31.297Z",
-   "id": "_bw1tuIXq6k",
-   "titulo": "Entramos al río donde la minería ilegal borró el bosque: así opera la fiebre del oro en Colombia",
-   "canal": "Portafolio",
-   "hace": "hace 4 m",
-   "duracion": "4:34",
-   "visto": "2026-11-25T12:11:32.734Z"
-  },
-  {
-   "publicado": "2026-07-06T13:48:38.048Z",
-   "id": "19l_O3VHgvY",
-   "titulo": "Rol de la ANM y las Alcaldías en la Minería de Subsistencia",
-   "canal": "Agencia Nacional de Minería",
-   "hace": "hace 5 m",
-   "duracion": "2:05",
-   "visto": "2026-12-03T13:48:40.676Z"
   }
  ]
 }
