@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T21:47:18.622Z",
+ "actualizado": "2026-12-07T03:21:32.966Z",
  "items": [
   {
    "publicado": "2026-12-06T04:15:48.737Z",
@@ -9,6 +9,15 @@
    "hace": "hace 22 h",
    "duracion": "1:02",
    "visto": "2026-12-06T04:15:49.518Z"
+  },
+  {
+   "publicado": "2026-12-05T03:21:22.646Z",
+   "id": "OH_hBJz6x5Q",
+   "titulo": "Video Formalizacion minera ODS",
+   "canal": "JUAN PABLO MONTOYA MARTINEZ",
+   "hace": "hace 2 días",
+   "duracion": "2:30",
+   "visto": "2026-12-07T03:21:30.130Z"
   },
   {
    "publicado": "2026-12-02T08:34:37.295Z",
@@ -261,15 +270,6 @@
    "hace": "hace 2 m",
    "duracion": "1:47",
    "visto": "2026-11-26T01:12:52.852Z"
-  },
-  {
-   "publicado": "2026-09-26T12:11:31.297Z",
-   "id": "DbrtHsBKhEE",
-   "titulo": "SOBREVUELO EVIDENCIA EL IMPACTO DE LA MINERÍA ILEGAL EN EL BAJO CAUCA ANTIOQUEÑO",
-   "canal": "Primicia Caribe TV",
-   "hace": "hace 2 m",
-   "duracion": "0:43",
-   "visto": "2026-11-25T12:11:32.082Z"
   }
  ]
 }
