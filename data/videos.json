@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T20:09:38.764Z",
+ "actualizado": "2026-12-11T10:36:27.377Z",
  "items": [
   {
    "publicado": "2026-12-10T20:09:27.676Z",
@@ -18,6 +18,15 @@
    "hace": "hace 9 h",
    "duracion": "13:12",
    "visto": "2026-12-09T13:34:51.952Z"
+  },
+  {
+   "publicado": "2026-12-09T10:36:17.950Z",
+   "id": "Ngm7eYVhafE",
+   "titulo": "Uso del mercurio en la mineria",
+   "canal": "enen",
+   "hace": "hace 2 días",
+   "duracion": "5:57",
+   "visto": "2026-12-11T10:36:27.377Z"
   },
   {
    "publicado": "2026-12-06T04:15:48.737Z",
@@ -182,6 +191,15 @@
    "visto": "2026-11-26T01:12:45.009Z"
   },
   {
+   "publicado": "2026-11-11T10:36:17.950Z",
+   "id": "lZfm4O1jazs",
+   "titulo": "Minería de subsistencia en Tuluá: requisitos para el eventual registro en GÉNESIS",
+   "canal": "TELURO PRODUCCIONES",
+   "hace": "hace 1 m",
+   "duracion": "2:40",
+   "visto": "2026-12-11T10:36:20.362Z"
+  },
+  {
    "publicado": "2026-11-10T20:09:27.676Z",
    "id": "5p0YRnK5rFY",
    "titulo": "PROYECTO DE LEY MINERA",
@@ -252,24 +270,6 @@
    "hace": "hace 4 sem.",
    "duracion": "1:01:16",
    "visto": "2026-11-26T01:12:45.803Z"
-  },
-  {
-   "publicado": "2026-10-27T01:12:43.478Z",
-   "id": "tPTDzzLt_xo",
-   "titulo": "Ley MAPE: ¿Se logrará la formalización minera hasta el 2028?",
-   "canal": "CANAL RUMBO MINERO ",
-   "hace": "hace 1 m",
-   "duracion": "1:05:01",
-   "visto": "2026-11-26T01:12:45.009Z"
-  },
-  {
-   "publicado": "2026-10-27T01:12:43.478Z",
-   "id": "XGMMWwlv1sc",
-   "titulo": "Nueva ley minera plantea dos regímenes para formalizar a pequeños mineros",
-   "canal": "Maz Media TV",
-   "hace": "hace 1 m",
-   "duracion": "3:02",
-   "visto": "2026-11-26T01:12:45.009Z"
   }
  ]
 }
