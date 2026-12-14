@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-13T08:09:40.622Z",
+ "actualizado": "2026-12-14T00:06:52.893Z",
  "items": [
+  {
+   "publicado": "2026-12-14T00:06:43.533Z",
+   "id": "hZb_0Ncvbl4",
+   "titulo": "AuVert: la forma de hacer minería verde | Oro sin mercurio en el Chocó, Colombia",
+   "canal": "AuVert",
+   "hace": "hace 3 h",
+   "duracion": "12:14",
+   "visto": "2026-12-14T00:06:52.892Z"
+  },
   {
    "publicado": "2026-12-10T20:09:27.676Z",
    "id": "FYTKNfB12zw",
@@ -63,6 +72,15 @@
    "hace": "Transmitido hace 4 días",
    "duracion": "2:55:41",
    "visto": "2026-12-09T01:26:43.247Z"
+  },
+  {
+   "publicado": "2026-12-05T00:06:43.533Z",
+   "id": "gQp1pRDB_cs",
+   "titulo": "🔴 EN VIVO | Cámara de Diputados debate la Ley MAPE y el futuro del proceso de formalización minera",
+   "canal": "elmuqui",
+   "hace": "Transmitido hace 9 días",
+   "duracion": "7:57",
+   "visto": "2026-12-14T00:06:46.520Z"
   },
   {
    "publicado": "2026-12-02T08:34:37.295Z",
@@ -252,24 +270,6 @@
    "hace": "Transmitido hace 3 sem.",
    "duracion": "24:58",
    "visto": "2026-11-28T11:37:33.721Z"
-  },
-  {
-   "publicado": "2026-11-05T01:12:43.478Z",
-   "id": "rjheIfx-51U",
-   "titulo": "Proyecto de ley MAPE presenta vacíos que dificultarían la formalización minera",
-   "canal": "24 Horas",
-   "hace": "hace 3 sem.",
-   "duracion": "10:58",
-   "visto": "2026-11-26T01:12:45.009Z"
-  },
-  {
-   "publicado": "2026-11-04T12:11:31.297Z",
-   "id": "lfVqYaege1k",
-   "titulo": "Foro Minero Bajo Cauca 2026",
-   "canal": "wilroher Rodriguez",
-   "hace": "hace 3 sem.",
-   "duracion": "0:34",
-   "visto": "2026-11-25T12:11:32.082Z"
   }
  ]
 }
