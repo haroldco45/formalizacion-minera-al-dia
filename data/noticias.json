@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T14:02:15.598Z",
+ "actualizado": "2026-12-19T18:18:00.286Z",
  "items": [
   {
    "titulo": "Fujimori promulgó Ley 32757 de la Pequeña Minería y Minería Artesanal",
@@ -66,6 +66,14 @@
    "_intentado": true
   },
   {
+   "titulo": "Exministro explica qué cambiaría con la nueva ley de formalización minera",
+   "url": "https://www.deperu.com/tv/lfJtVQnO8Vo.exministro-explica-que-cambiaria-con-la-nueva-ley-de-formalizacion-minera.UCxgO_rak_BKZP8VNVmYqbWg.html",
+   "fuente": "DePeru.com",
+   "fecha": "2026-12-18T16:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
    "titulo": "Keiko Fujimori tras promulgación de la Ley MAPE: \"Es un nuevo inicio para la pequeña minería\"",
    "url": "https://www.exitosanoticias.pe/politica/keiko-fujimori-tras-promulgacion-ley-mape-es-nuevo-inicio-pequena-mineria-n190631",
    "fuente": "Exitosa Noticias",
@@ -102,6 +110,14 @@
    "fuente": "Exitosa Noticias",
    "fecha": "2026-12-18T06:13:00.000Z",
    "imagen": "https://statics.exitosanoticias.pe/2026/12/6b2545f1d86a2.png"
+  },
+  {
+   "titulo": "formalización minera Perú",
+   "url": "https://www.cronicaviva.com.pe/tag/formalizacion-minera-peru/",
+   "fuente": "Crónica Viva",
+   "fecha": "2026-12-17T16:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Minam presentó diagnóstico del comercio legal e ilegal de mercurio en el Perú",
@@ -1967,21 +1983,6 @@
    "fecha": "2026-11-11T21:54:20.000Z",
    "imagen": "",
    "_intentado": true
-  },
-  {
-   "titulo": "Perú: advierten que nueva prórroga del proceso de formalización minera postergaría cambios estructurales",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcHB0enZmclU4ZlM4d1JTdDctOFYyY3dwNmQ5cV9vQU5CM0ZqR2l3Vi0zZVR0R0JfZHBrbTYwN3NlR1FZODBKdWZJdFB2MlRVT05UcEE4N2lEdGRiRmMxRUMwclpYWk9uYy1ROWxIWGR1cllqS2hYT1dIQnFoV25DLUJPeDduUThoTnZXU0NGeWN3U19ZMEdMWlJjRm01MHBYaGRzV0cyREROX0VrVi1kVU1CVHgxSUNvXzVmdmxNWEc4ekMzNzl4UUstTmo?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Portal Minero",
-   "fecha": "2026-11-11T17:04:35.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Minem brindó asistencia sobre formalización minera a comunidad campesina de Ispacas",
-   "url": "https://andina.pe/agencia/noticia-minem-brindo-asistencia-sobre-formalizacion-minera-a-comunidad-campesina-ispacas-1099721.aspx",
-   "fuente": "Agencia Peruana de Noticias | ANDINA",
-   "fecha": "2026-11-11T16:00:00.000Z",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/11/12/001331545W.webp"
   }
  ]
 }
