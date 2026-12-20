@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T06:09:59.275Z",
+ "actualizado": "2026-12-20T12:51:18.959Z",
  "items": [
   {
    "publicado": "2026-12-19T18:18:00.354Z",
@@ -9,6 +9,15 @@
    "hace": "hace 4 h",
    "duracion": "4:30",
    "visto": "2026-12-19T18:18:10.393Z"
+  },
+  {
+   "publicado": "2026-12-18T12:51:09.845Z",
+   "id": "9MkgDbw5Tkk",
+   "titulo": "Audiencia Pública Minera Puerto Libertador, Córdoba - 10 de diciembre de 2026",
+   "canal": "Agencia Nacional de Minería",
+   "hace": "hace 2 días",
+   "duracion": "5:22:13",
+   "visto": "2026-12-20T12:51:16.417Z"
   },
   {
    "publicado": "2026-12-18T01:38:47.550Z",
@@ -261,15 +270,6 @@
    "hace": "hace 5 días",
    "duracion": "22:40",
    "visto": "2026-11-26T01:12:45.803Z"
-  },
-  {
-   "publicado": "2026-11-20T06:09:49.673Z",
-   "id": "tPTDzzLt_xo",
-   "titulo": "Ley MAPE: ¿Se logrará la formalización minera hasta el 2028?",
-   "canal": "CANAL RUMBO MINERO ",
-   "hace": "hace 1 m",
-   "duracion": "1:05:01",
-   "visto": "2026-12-20T06:09:50.972Z"
   }
  ]
 }
