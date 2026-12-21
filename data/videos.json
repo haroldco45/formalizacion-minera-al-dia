@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T07:10:01.913Z",
+ "actualizado": "2026-12-21T17:10:51.284Z",
  "items": [
   {
    "publicado": "2026-12-20T21:28:42.880Z",
@@ -18,6 +18,15 @@
    "hace": "hace 4 h",
    "duracion": "4:30",
    "visto": "2026-12-19T18:18:10.393Z"
+  },
+  {
+   "publicado": "2026-12-19T17:10:40.933Z",
+   "id": "lfJtVQnO8Vo",
+   "titulo": "🔴🔵 Exministro explica qué cambiaría con la nueva ley de formalización minera",
+   "canal": "Exitosa Noticias",
+   "hace": "hace 2 días",
+   "duracion": "14:36",
+   "visto": "2026-12-21T17:10:41.565Z"
   },
   {
    "publicado": "2026-12-18T12:51:09.845Z",
@@ -261,15 +270,6 @@
    "hace": "hace 3 días",
    "duracion": "0:37",
    "visto": "2026-11-30T23:20:08.218Z"
-  },
-  {
-   "publicado": "2026-11-27T04:33:52.388Z",
-   "id": "m400seEEr0A",
-   "titulo": "Formalización minera: entre las presiones políticas y los riesgos de impunidad",
-   "canal": "CANAL RUMBO MINERO ",
-   "hace": "hace 13 días",
-   "duracion": "59:19",
-   "visto": "2026-12-10T04:33:53.219Z"
   }
  ]
 }
