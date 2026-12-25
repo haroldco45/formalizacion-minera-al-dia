@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T08:54:25.024Z",
+ "actualizado": "2026-12-25T16:29:07.183Z",
  "items": [
   {
    "publicado": "2026-12-20T21:28:42.880Z",
@@ -36,6 +36,15 @@
    "hace": "hace 5 días",
    "duracion": "28:17",
    "visto": "2026-12-24T15:38:56.799Z"
+  },
+  {
+   "publicado": "2026-12-18T16:28:56.636Z",
+   "id": "wnNE4MQSsJ8",
+   "titulo": "Análisis de presencia de mercurio en personas AARIMO",
+   "canal": "Sociedad Zoológica de Frankfurt Colombia ",
+   "hace": "hace 7 días",
+   "duracion": "6:57",
+   "visto": "2026-12-25T16:29:07.182Z"
   },
   {
    "publicado": "2026-12-18T12:51:09.845Z",
@@ -261,15 +270,6 @@
    "hace": "hace 3 días",
    "duracion": "3:24",
    "visto": "2026-12-05T08:22:15.134Z"
-  },
-  {
-   "publicado": "2026-12-01T08:34:37.295Z",
-   "id": "x2vb2PpX6PA",
-   "titulo": "Pequeña minería legal en Colombia",
-   "canal": "Andrés Martínez",
-   "hace": "hace 3 días",
-   "duracion": "1:35",
-   "visto": "2026-12-04T08:34:46.884Z"
   }
  ]
 }
